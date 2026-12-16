@@ -1,0 +1,131 @@
+/**
+ * @license
+ * MyFonts Webfont Build ID 3649774, 2018-10-03T10:53:17-0400
+ * 
+ * The fonts listed in this notice are subject to the End User License
+ * Agreement(s) entered into by the website owner. All other parties are 
+ * explicitly restricted from using the Licensed Webfonts(s).
+ * 
+ * You may obtain a valid license at the URLs below.
+ * 
+ * Webfont: HelveticaNeueLTPro-UltLt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-25-ultra-light/
+ * 
+ * Webfont: HelveticaNeueLTPro-UltLtIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-26-ultra-light-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Th by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-35-thin/
+ * 
+ * Webfont: HelveticaNeueLTPro-ThIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-36-thin-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Lt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-45-light-189172/
+ * 
+ * Webfont: HelveticaNeueLTPro-LtIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/46-light-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Roman by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-55-roman/
+ * 
+ * Webfont: HelveticaNeueLTPro-It by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-56-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Md by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-65-medium/
+ * 
+ * Webfont: HelveticaNeueLTPro-MdIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-66-medium-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Bd by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-75-bold/
+ * 
+ * Webfont: HelveticaNeueLTPro-BdIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-76-bold-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Hv by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-85-heavy/
+ * 
+ * Webfont: HelveticaNeueLTPro-HvIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-86-heavy-italic/
+ * 
+ * Webfont: HelveticaNeueLTPro-Blk by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-95-black/
+ * 
+ * Webfont: HelveticaNeueLTPro-BlkIt by Linotype
+ * URL: https:https://www.myfonts.com/fonts/linotype/neue-helvetica/pro-96-black-italic/
+ * 
+ * 
+ * License: https:https://www.myfonts.com/viewlicense?type=web&buildid=3649774
+ * Licensed pageviews: 250,000
+ * Webfonts copyright: Copyright &#x00A9; 2014 Monotype Imaging Inc. All rights reserved.
+ * 
+ * © 2018 MyFonts Inc
+*/
+
+
+/* @import must be at top of file, otherwise CSS will not work */
+@import url("https://hello.myfonts.net/count/37b0ee");
+
+
+@font-face {font-family: 'HelveticaNeueLTPro-UltLt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_0_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_0_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_0_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_0_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_0_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-UltLtIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_1_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_1_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_1_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_1_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_1_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Th';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_2_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_2_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_2_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_2_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_2_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-ThIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_3_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_3_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_3_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_3_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_3_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Lt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_4_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_4_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_4_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_4_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_4_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-LtIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_5_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_5_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_5_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_5_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_5_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Roman';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_6_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_6_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_6_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_6_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_6_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-It';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_7_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_7_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_7_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_7_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_7_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Md';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_8_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_8_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_8_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_8_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_8_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-MdIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_9_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_9_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_9_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_9_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_9_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Bd';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_A_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_A_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_A_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_A_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_A_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-BdIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_B_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_B_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_B_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_B_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_B_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Hv';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_C_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_C_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_C_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_C_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_C_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-HvIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_D_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_D_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_D_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_D_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_D_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-Blk';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_E_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_E_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_E_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_E_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_E_0.ttf") format('truetype');}
+ 
+  
+@font-face {font-family: 'HelveticaNeueLTPro-BlkIt';src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_F_0.eot");src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_F_0.eot?#iefix") format('embedded-opentype'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_F_0.woff2") format('woff2'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_F_0.woff") format('woff'),url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/37B0EE_F_0.ttf") format('truetype');}
+
+
+/*Ingeborg Bold Webfont - speciment */
+@font-face {
+    font-family: 'ingeborg-bold';
+    src: url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/ingeborg-bold-webfont.woff2") format('woff2'),
+         url("https://labs.icahn.mssm.edu/nycit/wp-content/themes/ChildThemeDivi-nycit/webfonts/ingeborg-bold-webfont.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+} 
+
+
+

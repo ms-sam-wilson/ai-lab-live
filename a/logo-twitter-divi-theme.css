@@ -1,0 +1,15 @@
+/*replace Twitter icon with X in Divi Social Follow module*/
+/* Divi Child Themes */
+.et-social-twitter a.icon:before, 
+.et-social-x a.icon:before {
+    content: "\e61b";
+    font-family: "Font Awesome 6 Brands" !important;
+}
+.et_monarch .et_social_icon_twitter:before, .et_monarch .et_social_icon_twitter:after, 
+.et_monarch .et_social_icon_x:before, .et_monarch .et_social_icon_x:after {
+    content: "\e61b";
+    font-family: "Font Awesome 6 Brands" !important;
+}
+/*End - replace Twitter icon with X in Divi Social Follow module*/
+
+

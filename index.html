@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MSW AI Laboratory review clone</title>
+<meta name="claude:search" content="Private review copy of the MSW AI Laboratory website redesign. Five linked pages: Home, About Us, Team, Research and Publications.">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}iframe{border:0;width:100%;height:100%;display:block}</style></head>
+<body><iframe id="f" title="MSW AI Laboratory" src="p/home.html"></iframe>
+<script>var P=['home','about-us','team','research','publications'],f=document.getElementById('f'),cur='home';
+function show(n){if(P.indexOf(n)<0)n='home';if(n!==cur){cur=n;f.src='p/'+n+'.html'}}
+addEventListener('message',function(e){if(e.source===f.contentWindow&&e.data&&P.indexOf(e.data.bl)>-1){location.hash=e.data.bl;show(e.data.bl)}});
+addEventListener('hashchange',function(){show(location.hash.slice(1))});show(location.hash.slice(1));</script></body></html>
